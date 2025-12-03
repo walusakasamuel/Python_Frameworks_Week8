@@ -1,0 +1,31 @@
+# Virtual environment
+.venv/
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+# Large datasets
+data/
+datasets/
+CORD-19/
+*.csv
+*.json
+*.zip
+*.tsv
+metadata.csv
+
+# Jupyter notebook cache
+*.ipynb_checkpoints/
+
+# Ignore virtual environment
+.venv/
+
+# Ignore large datasets
+CORD-19/
+*.csv
+*.tsv
+*.zip
+*.json
+
+
+
