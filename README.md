@@ -2,6 +2,8 @@
 
 A comprehensive analysis of the CORD-19 dataset with an interactive Streamlit dashboard.
 
+## Python Frameworks 
+
 ## 📋 Project Overview
 
 This project analyzes the CORD-19 metadata to uncover insights about COVID-19 research publications, including publication trends, top journals, and common research themes.
@@ -28,19 +30,37 @@ This project analyzes the CORD-19 metadata to uncover insights about COVID-19 re
 6. `analysis_report.txt` - Summary report
 
 
-
 ## 🚀 Quick Start
 
 ### 1. Installation
+Option 1: Using Jupyter Notebook (Recommended)
 
-```bash
-# Clone the repository
-git clone <your-repo-url>
-cd Frameworks_Assignment
+# 1. Clone the repository
+git clone <https://github.com/walusakasamuel/Python_Frameworks_Week8.git>
+cd Python_Frameworks_Week8
+# 2. Install dependencies
+pip install pandas matplotlib seaborn streamlit wordcloud
+# 3. Open the notebook
+jupyter notebook CORD19_Analysis_Final.ipynb
+# 4. Run all cells (Kernel → Restart & Run All)
+# 5. Run the Streamlit app
+streamlit run app.py
+
+Option 2: Using Python Scripts
+# If you prefer scripts instead of notebook:
+python -c "
+import pandas as pd
+import matplotlib.pyplot as plt
+from wordcloud import WordCloud
+# The analysis code here
+print('Analysis complete!')
+"
 
 # Install dependencies
 pip install -r requirements.txt
 
+
+📊 Analysis Details
 2. Download Data
 Download metadata.csv from Kaggle CORD-19 Dataset and place it in the project root directory.
 
@@ -131,3 +151,9 @@ Feel free to fork this project and submit pull requests with improvements!
 
 📄 License
 This project is created for educational purposes as part of a Python frameworks assignment.
+
+👤 Author
+Samuel Walusaka
+
+🔗 GitHub Repository
+https://github.com/walusakasamuel/Python_Frameworks_Week8.git
